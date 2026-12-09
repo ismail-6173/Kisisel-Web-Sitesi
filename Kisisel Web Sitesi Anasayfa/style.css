@@ -1,0 +1,249 @@
+:root {
+    --bg-dark: #0B1924;          /* Ana koyu lacivert arka plan rengi */
+    --bg-card: #102332;          /* Kart ve kutuların koyu zemin rengi */
+    --border-dark: #1D3549;      /* Koyu zemin üzerindeki ince kenarlık rengi */
+    --bg-hero: #EAF0F0;          /* Hero bölümünün açık arka plan rengi */
+    --bg-light: #F6F8F8;         /* 4'lü kart alanının açık zemin rengi */
+    --card-light: #FFFFFF;       /* Açık kartların beyaz zemin rengi */
+    --border-light: #E2E8F0;     /* Açık kartların kenarlık rengi */
+    --accent: #316466;           /* Ana buton ve vurgu rengi */
+    --accent-soft: #638586;      /* Hero yarım daire rengi */
+    --accent-label: #4D8B8E;     /* Bölüm üst etiketlerinin rengi */
+    --text-dark: #0B1924;        /* Açık zeminlerdeki koyu yazı rengi */
+    --text-muted-light: #526473; /* Açık zeminlerdeki ikincil gri yazı rengi */
+    --text-muted-dark: #94A8B8;  /* Koyu zeminlerdeki ikincil yazı rengi */
+    --text-nav: #CBD5E1;         /* Menü bağlantılarının yazı rengi */
+    }
+
+  * {
+    margin: 0;                   
+    padding: 0;                 
+    box-sizing: border-box;     
+    }
+
+  html{
+    scroll-behavior: smooth;
+    }
+
+  body{
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-dark);
+    color:#FFFFFF;
+    line-height: 1.6;
+    }
+  .kapsayici{
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+    }
+
+  .ust-menu{
+    background-color: var(--bg-dark);
+    border-bottom: 1px solid var(--border-dark);
+    padding: 14px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    }
+
+  .menu-ici{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    }
+
+  .logo-baglantisi{
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    padding-right: 24px ;
+    border-right:  1px solid #2A4356;
+    }
+  .logo-gorseli{
+    height: 36px;
+    width: auto;
+    object-fit: contain;
+    }
+  
+  .menu{
+    display: flex;
+    gap: 28px;
+    margin: 0 auto;
+    }
+  .menu a{
+    color: var(--text-nav);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+    }
+
+  .menu a:hover{
+    color: #FFFFFF;
+    }
+
+  .giris{
+    background-color: var(--bg-hero);
+    color: var(--text-dark);
+    padding: 72px 0 0;
+    overflow: hidden;
+    }
+
+  .giris-alani{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 48px;
+    }
+
+  .giris-sol{
+    max-width: 550px;
+    padding-bottom: 84px;
+    }
+
+  .giris-etiketi {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #638586;
+    margin-bottom: 16px;
+    }
+
+    .giris-basligi {
+        font-size: 48px;
+        font-weight: 800;
+        line-height: 1.12;
+        margin-bottom: 20px;
+        letter-spacing: 0.5px;
+    }
+
+  .giris-aciklamasi{
+    font-size: 15px;
+    color: var(--text-muted-light);
+    margin-bottom: 30px;
+    }
+
+  .giris-dugmeleri{
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    }
+
+  .turkuaz-dugme{
+    background-color: var(--accent);
+    color: #FFFFFF;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 12px 22px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    }
+
+  .metin-dugmesi{
+    color: var(--text-dark);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    }
+
+  .metin-dugmesi:hover {
+    color: var(--accent);
+    }
+    
+
+  .giris-sag{
+    position: relative;
+    width: 380px;
+    height: 380px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-end;
+    }
+
+  .giris-rozeti {
+    display: inline-block;
+    background-color: #0B1924;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 10px 18px;
+    border-radius: 999px;
+    margin-bottom: 24px;
+    z-index: 2;
+    }
+
+  .giris-dairesi {
+    width: 340px;
+    height: 340px;
+    background-color: #638586;
+    border-radius: 50%;
+    margin-bottom: -170px;
+    }
+
+  .kartlar-bolumu {
+    background-color: var(--bg-light); 
+    padding: 64px 0 72px;
+    }
+  
+  .kartlar-alani {
+    display: grid;              
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;                   
+    }
+  
+  .bilgi-karti {
+    background-color: var(--card-light);
+    border: 1px solid var(--border-light); 
+    border-radius: 16px;        
+    padding: 24px;
+    text-decoration: none;
+    color: var(--text-dark);
+    display: flex;
+    flex-direction: column;      
+    min-height: 230px;
+    transition: transform 0.2s ease;
+    }
+  
+  .bilgi-karti:hover {
+    transform: translateY(-4px);
+    }
+  
+  .kart-numarasi {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #E2EAEB; 
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    }
+  
+  .bilgi-karti h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    }
+  
+  .bilgi-karti p {
+    font-size: 13px;
+    color: var(--text-muted-light);
+    flex-grow: 1;                
+    }
+  
+  .kart-noktasi {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: var(--accent);
+    align-self: flex-end;        
+    margin-top: 16px;
+    }
