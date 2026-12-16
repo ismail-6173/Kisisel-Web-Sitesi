@@ -1,18 +1,18 @@
 :root {
-    --bg-dark: #0B1924;          /* Ana koyu lacivert arka plan rengi */
-    --bg-card: #102332;          /* Kart ve kutuların koyu zemin rengi */
-    --border-dark: #1D3549;      /* Koyu zemin üzerindeki ince kenarlık rengi */
-    --bg-hero: #EAF0F0;          /* Hero bölümünün açık arka plan rengi */
-    --bg-light: #F6F8F8;         /* 4'lü kart alanının açık zemin rengi */
-    --card-light: #FFFFFF;       /* Açık kartların beyaz zemin rengi */
-    --border-light: #E2E8F0;     /* Açık kartların kenarlık rengi */
-    --accent: #316466;           /* Ana buton ve vurgu rengi */
-    --accent-soft: #638586;      /* Hero yarım daire rengi */
-    --accent-label: #4D8B8E;     /* Bölüm üst etiketlerinin rengi */
-    --text-dark: #0B1924;        /* Açık zeminlerdeki koyu yazı rengi */
-    --text-muted-light: #526473; /* Açık zeminlerdeki ikincil gri yazı rengi */
-    --text-muted-dark: #94A8B8;  /* Koyu zeminlerdeki ikincil yazı rengi */
-    --text-nav: #CBD5E1;         /* Menü bağlantılarının yazı rengi */
+    --bg-dark: #0B1924;      
+    --bg-card: #102332;          
+    --border-dark: #1D3549;      
+    --bg-hero: #EAF0F0;         
+    --bg-light: #F6F8F8;         
+    --card-light: #FFFFFF;      
+    --border-light: #E2E8F0;    
+    --accent: #316466;         
+    --accent-soft: #638586;      
+    --accent-label: #4D8B8E;     
+    --text-dark: #0B1924;       
+    --text-muted-light: #526473; 
+    --text-muted-dark: #94A8B8; 
+    --text-nav: #CBD5E1;         
     }
 
   * {
