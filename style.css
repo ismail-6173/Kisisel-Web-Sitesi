@@ -30,6 +30,7 @@ body {
   background-color: var(--bg-dark);
   color: #FFFFFF;
   line-height: 1.6;
+  overflow-x: hidden;
 }
 
 .kapsayici {
@@ -51,6 +52,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  position: relative;
 }
 
 .logo-baglantisi {
@@ -59,12 +61,35 @@ body {
   text-decoration: none;
   padding-right: 24px;
   border-right: 1px solid #2A4356;
+  flex-shrink: 0;
 }
 
 .logo-gorseli {
   height: 36px;
   width: auto;
   object-fit: contain;
+}
+
+.menu-dugmesi {
+  display: none;
+  background: transparent;
+  border: 1px solid var(--border-dark);
+  border-radius: 8px;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.menu-dugmesi span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background-color: #FFFFFF;
+  border-radius: 2px;
 }
 
 .menu {
@@ -247,6 +272,7 @@ body {
 .koyu-bolum {
   background-color: var(--bg-dark);
   padding: 72px 0 16px;
+  scroll-margin-top: 76px;
 }
 
 .bolum-etiketi {
@@ -598,6 +624,37 @@ body {
   }
 }
 
+@media (max-width: 768px) {
+  .menu-dugmesi {
+    display: inline-flex;
+  }
+
+  .logo-baglantisi {
+    border-right: none;
+    padding-right: 0;
+  }
+
+  .menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 14px);
+    left: 0;
+    right: 0;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-dark);
+    border-radius: 12px;
+    padding: 16px 20px;
+    flex-direction: column;
+    gap: 14px;
+    margin: 0;
+    z-index: 200;
+  }
+
+  .menu.acik {
+    display: flex;
+  }
+}
+
 @media (max-width: 600px) {
   .kartlar-alani,
   .projeler-alani,
@@ -605,9 +662,6 @@ body {
   .yetenekler-alani,
   .form-satiri {
     grid-template-columns: 1fr;
-  }
-  .menu {
-    display: none;
   }
   .giris-basligi {
     font-size: 36px;
