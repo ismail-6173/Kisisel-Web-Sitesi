@@ -315,22 +315,5 @@
     </div>
   </footer>
 
-  <script>
-    const menuDugmesi = document.querySelector('.menu-dugmesi');
-    const anaMenu = document.getElementById('ana-menu');
-
-    menuDugmesi.addEventListener('click', () => {
-      const acikMi = anaMenu.classList.toggle('acik');
-      menuDugmesi.setAttribute('aria-expanded', String(acikMi));
-    });
-
-    anaMenu.querySelectorAll('a').forEach((baglanti) => {
-      baglanti.addEventListener('click', () => {
-        anaMenu.classList.remove('acik');
-        menuDugmesi.setAttribute('aria-expanded', 'false');
-      });
-    });
-  </script>
-
 </body>
 </html>
