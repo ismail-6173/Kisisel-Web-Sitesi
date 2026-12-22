@@ -667,3 +667,38 @@ body {
     font-size: 36px;
   }
 }
+.menu-checkbox {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .menu-dugmesi {
+    display: inline-flex !important;
+    margin-left: auto;
+  }
+
+  .logo-baglantisi {
+    border-right: none;
+    padding-right: 0;
+  }
+
+  .menu {
+    display: none !important;
+    position: absolute;
+    top: calc(100% + 14px);
+    left: 0;
+    right: 0;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-dark);
+    border-radius: 12px;
+    padding: 16px 20px;
+    flex-direction: column;
+    gap: 14px;
+    margin: 0;
+    z-index: 200;
+  }
+
+  .menu-checkbox:checked ~ .menu {
+    display: flex !important;
+  }
+}
