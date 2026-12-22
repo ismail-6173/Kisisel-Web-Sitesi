@@ -13,26 +13,19 @@
 </head>
 <body>
 
-  <header class="ust-menu">
+<header class="ust-menu">
     <div class="kapsayici menu-ici">
 
       <a href="#anasayfa" class="logo-baglantisi">
-        <!-- GitHub Pages büyük/küçük harf duyarlıdır: repodaki dosya adıyla birebir eşleşmeli -->
         <img src="logo.png" alt="İsmail Yaşar Çetinkaya Logo" class="logo-gorseli" />
       </a>
 
-      <!-- Mobilde menüyü açıp kapatmak için hamburger düğmesi -->
-      <button
-        type="button"
-        class="menu-dugmesi"
-        aria-label="Menüyü aç/kapat"
-        aria-expanded="false"
-        aria-controls="ana-menu"
-      >
+      <input type="checkbox" id="menu-ac" class="menu-checkbox" aria-hidden="true" />
+      <label for="menu-ac" class="menu-dugmesi" aria-label="Menüyü aç/kapat">
         <span></span>
         <span></span>
         <span></span>
-      </button>
+      </label>
 
       <nav id="ana-menu" class="menu">
         <a href="#anasayfa">Ana Sayfa</a>
