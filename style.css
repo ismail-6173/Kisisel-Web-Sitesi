@@ -1,0 +1,615 @@
+:root {
+  --bg-dark: #0B1924;
+  --bg-card: #102332;
+  --border-dark: #1D3549;
+  --bg-hero: #EAF0F0;
+  --bg-light: #F6F8F8;
+  --card-light: #FFFFFF;
+  --border-light: #E2E8F0;
+  --accent: #316466;
+  --accent-soft: #638586;
+  --accent-label: #4D8B8E;
+  --text-dark: #0B1924;
+  --text-muted-light: #526473;
+  --text-muted-dark: #94A8B8;
+  --text-nav: #CBD5E1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-dark);
+  color: #FFFFFF;
+  line-height: 1.6;
+}
+
+.kapsayici {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.ust-menu {
+  background-color: var(--bg-dark);
+  border-bottom: 1px solid var(--border-dark);
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.menu-ici {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-baglantisi {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  padding-right: 24px;
+  border-right: 1px solid #2A4356;
+}
+
+.logo-gorseli {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+}
+
+.menu {
+  display: flex;
+  gap: 28px;
+  margin: 0 auto;
+}
+
+.menu a {
+  color: var(--text-nav);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.menu a:hover {
+  color: #FFFFFF;
+}
+
+.giris {
+  background-color: var(--bg-hero);
+  color: var(--text-dark);
+  padding: 72px 0 0;
+  overflow: hidden;
+}
+
+.giris-alani {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
+}
+
+.giris-sol {
+  max-width: 550px;
+  padding-bottom: 84px;
+}
+
+.giris-etiketi {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--text-muted-light);
+  margin-bottom: 16px;
+}
+
+.giris-basligi {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.12;
+  margin-bottom: 20px;
+}
+
+.giris-aciklamasi {
+  font-size: 15px;
+  color: var(--text-muted-light);
+  margin-bottom: 30px;
+}
+
+.giris-dugmeleri {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.turkuaz-dugme {
+  background-color: var(--accent);
+  color: #FFFFFF;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 12px 22px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.metin-dugmesi {
+  color: var(--text-dark);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.giris-sag {
+  position: relative;
+  width: 380px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.giris-rozeti {
+  background-color: var(--bg-dark);
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 10px 18px;
+  border-radius: 999px;
+  margin-bottom: 24px;
+  z-index: 2;
+}
+
+.giris-dairesi {
+  width: 340px;
+  height: 340px;
+  background-color: var(--accent-soft);
+  border-radius: 50%;
+  margin-bottom: -170px;
+}
+
+.kartlar-bolumu {
+  background-color: var(--bg-light);
+  padding: 64px 0 72px;
+}
+
+.kartlar-alani {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.bilgi-karti {
+  background-color: var(--card-light);
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 24px;
+  text-decoration: none;
+  color: var(--text-dark);
+  display: flex;
+  flex-direction: column;
+  min-height: 230px;
+  transition: transform 0.2s ease;
+}
+
+.bilgi-karti:hover {
+  transform: translateY(-4px);
+}
+
+.kart-numarasi {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #E2EAEB;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.bilgi-karti h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.bilgi-karti p {
+  font-size: 13px;
+  color: var(--text-muted-light);
+  flex-grow: 1;
+}
+
+.kart-noktasi {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  align-self: flex-end;
+  margin-top: 16px;
+}
+
+.koyu-bolum {
+  background-color: var(--bg-dark);
+  padding: 72px 0 16px;
+}
+
+.bolum-etiketi {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--accent-label);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.bolum-basligi {
+  font-size: 28px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 24px;
+}
+
+.bolum-alt-basligi {
+  font-size: 13px;
+  color: var(--text-muted-dark);
+  max-width: 240px;
+}
+
+.govde-metni {
+  font-size: 14px;
+  color: var(--text-muted-dark);
+  margin-bottom: 16px;
+}
+
+.hakkimda-alani {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.etiketler-satiri {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.etiket {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-dark);
+  color: var(--text-nav);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 7px 14px;
+  border-radius: 999px;
+}
+
+.bilgi-kutusu {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-dark);
+  border-radius: 14px;
+  padding: 28px;
+}
+
+.bilgi-kutusu h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.bilgi-kutusu p {
+  font-size: 13.5px;
+  color: var(--text-muted-dark);
+  margin-bottom: 6px;
+}
+
+.yetenekler-alani {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+.yetenek-karti {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-dark);
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.yetenek-karti h3 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.yetenek-karti p {
+  font-size: 12px;
+  color: var(--text-muted-dark);
+  margin-bottom: 24px;
+}
+
+.yetenek-notu {
+  font-size: 11px;
+  color: var(--text-muted-dark);
+  margin-bottom: 8px;
+}
+
+.yetenek-cubugu {
+  width: 100%;
+  height: 4px;
+  background-color: #1A3246;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.yetenek-cubugu span {
+  display: block;
+  height: 100%;
+  background-color: var(--accent-label);
+}
+
+.projeler-alani {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.proje-karti {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-dark);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.proje-afisi {
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #FFFFFF;
+}
+
+.turkuaz-afis {
+  background-color: #4A7C7E;
+}
+
+.lacivert-afis {
+  background-color: #13283A;
+}
+
+.proje-icerigi {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+}
+
+.proje-icerigi h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.proje-icerigi p {
+  font-size: 13px;
+  color: var(--text-muted-dark);
+  margin-bottom: 18px;
+}
+
+.proje-etiketleri {
+  display: flex;
+  gap: 8px;
+}
+
+.proje-etiketleri span {
+  background-color: #162E42;
+  color: #7FB3B5;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.sertifikalar-alani {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.sertifika-karti {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-dark);
+  border-radius: 14px;
+  padding: 24px;
+}
+
+.sertifika-ust {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--text-muted-dark);
+  margin-bottom: 24px;
+}
+
+.sertifika-ok {
+  color: var(--accent-label);
+  font-size: 14px;
+}
+
+.sertifika-karti h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.sertifika-karti p {
+  font-size: 12.5px;
+  color: var(--text-muted-dark);
+}
+
+.iletisim-kutusu {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-dark);
+  border-radius: 16px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.iletisim-bilgisi h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.iletisim-bilgisi p {
+  font-size: 13.5px;
+  color: var(--text-muted-dark);
+  margin-bottom: 28px;
+}
+
+.iletisim-alt-etiket {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: var(--accent-label);
+  margin-bottom: 4px;
+}
+
+.iletisim-alt-metni {
+  font-size: 12.5px;
+  color: var(--text-muted-dark);
+}
+
+.form-satiri {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-grubu {
+  margin-bottom: 16px;
+}
+
+.form-grubu label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.form-grubu input,
+.form-grubu textarea {
+  width: 100%;
+  background-color: var(--bg-dark);
+  border: 1px solid var(--border-dark);
+  border-radius: 8px;
+  padding: 11px 14px;
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  outline: none;
+}
+
+.form-grubu input::placeholder,
+.form-grubu textarea::placeholder {
+  color: #64748B;
+}
+
+.form-grubu textarea {
+  resize: vertical;
+}
+
+.alt-bilgi {
+  background-color: #08131C;
+  border-top: 1px solid var(--border-dark);
+  padding: 24px 0;
+  margin-top: 72px;
+}
+
+.alt-bilgi-ic {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: var(--text-muted-dark);
+}
+
+.alt-bilgi-baglantilari {
+  display: flex;
+  gap: 24px;
+}
+
+.alt-bilgi-baglantilari a {
+  color: var(--text-muted-dark);
+  text-decoration: none;
+}
+
+.alt-bilgi-baglantilari a:hover {
+  color: #FFFFFF;
+}
+
+@media (max-width: 960px) {
+  .kartlar-alani,
+  .projeler-alani,
+  .sertifikalar-alani {
+    grid-template-columns: 1fr 1fr;
+  }
+  .yetenekler-alani {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .hakkimda-alani,
+  .iletisim-kutusu,
+  .giris-alani {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .kartlar-alani,
+  .projeler-alani,
+  .sertifikalar-alani,
+  .yetenekler-alani,
+  .form-satiri {
+    grid-template-columns: 1fr;
+  }
+  .menu {
+    display: none;
+  }
+  .giris-basligi {
+    font-size: 36px;
+  }
+}
