@@ -23,6 +23,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
@@ -30,7 +31,7 @@ body {
   background-color: var(--bg-dark);
   color: #FFFFFF;
   line-height: 1.6;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .kapsayici {
@@ -68,6 +69,10 @@ body {
   height: 36px;
   width: auto;
   object-fit: contain;
+}
+
+.menu-checkbox {
+  display: none;
 }
 
 .menu-dugmesi {
@@ -626,53 +631,6 @@ body {
 
 @media (max-width: 768px) {
   .menu-dugmesi {
-    display: inline-flex;
-  }
-
-  .logo-baglantisi {
-    border-right: none;
-    padding-right: 0;
-  }
-
-  .menu {
-    display: none;
-    position: absolute;
-    top: calc(100% + 14px);
-    left: 0;
-    right: 0;
-    background-color: var(--bg-card);
-    border: 1px solid var(--border-dark);
-    border-radius: 12px;
-    padding: 16px 20px;
-    flex-direction: column;
-    gap: 14px;
-    margin: 0;
-    z-index: 200;
-  }
-
-  .menu.acik {
-    display: flex;
-  }
-}
-
-@media (max-width: 600px) {
-  .kartlar-alani,
-  .projeler-alani,
-  .sertifikalar-alani,
-  .yetenekler-alani,
-  .form-satiri {
-    grid-template-columns: 1fr;
-  }
-  .giris-basligi {
-    font-size: 36px;
-  }
-}
-.menu-checkbox {
-  display: none;
-}
-
-@media (max-width: 768px) {
-  .menu-dugmesi {
     display: inline-flex !important;
     margin-left: auto;
   }
@@ -700,5 +658,18 @@ body {
 
   .menu-checkbox:checked ~ .menu {
     display: flex !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .kartlar-alani,
+  .projeler-alani,
+  .sertifikalar-alani,
+  .yetenekler-alani,
+  .form-satiri {
+    grid-template-columns: 1fr;
+  }
+  .giris-basligi {
+    font-size: 36px;
   }
 }
