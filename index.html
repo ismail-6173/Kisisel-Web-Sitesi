@@ -17,10 +17,24 @@
     <div class="kapsayici menu-ici">
 
       <a href="#anasayfa" class="logo-baglantisi">
-        <img src="Logo.png" alt="İsmail Yaşar Çetinkaya Logo" class="logo-gorseli" />
+        <!-- GitHub Pages büyük/küçük harf duyarlıdır: repodaki dosya adıyla birebir eşleşmeli -->
+        <img src="logo.png" alt="İsmail Yaşar Çetinkaya Logo" class="logo-gorseli" />
       </a>
 
-      <nav class="menu">
+      <!-- Mobilde menüyü açıp kapatmak için hamburger düğmesi -->
+      <button
+        type="button"
+        class="menu-dugmesi"
+        aria-label="Menüyü aç/kapat"
+        aria-expanded="false"
+        aria-controls="ana-menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="ana-menu" class="menu">
         <a href="#anasayfa">Ana Sayfa</a>
         <a href="#hakkimda">Hakkında</a>
         <a href="#egitim">Eğitim</a>
@@ -307,6 +321,23 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    const menuDugmesi = document.querySelector('.menu-dugmesi');
+    const anaMenu = document.getElementById('ana-menu');
+
+    menuDugmesi.addEventListener('click', () => {
+      const acikMi = anaMenu.classList.toggle('acik');
+      menuDugmesi.setAttribute('aria-expanded', String(acikMi));
+    });
+
+    anaMenu.querySelectorAll('a').forEach((baglanti) => {
+      baglanti.addEventListener('click', () => {
+        anaMenu.classList.remove('acik');
+        menuDugmesi.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
 
 </body>
 </html>
